@@ -4,11 +4,11 @@ const app = express()
 app.use(express.json())
 
 const menuItems = [
-  { id: 1, name: 'Espresso' },
-  { id: 2, name: 'Cappuccino'},
-  { id: 3, name: 'Latte'},
-  { id: 4, name: 'Cold Brew' },
-  { id: 5, name: 'Matcha Latte' },
+  { id: 1, name: 'Espresso', price : 3.50},
+  { id: 2, name: 'Cappuccino', price : 6.50},
+  { id: 3, name: 'Latte', , price : 6.00},
+  { id: 4, name: 'Cold Brew' , price : 4.50},
+  { id: 5, name: 'Matcha Latte' , price : 7.00},
 ]
 
 app.get('/', (req, res) => {
