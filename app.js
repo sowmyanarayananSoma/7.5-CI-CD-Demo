@@ -6,7 +6,7 @@ app.use(express.json())
 const menuItems = [
   { id: 1, name: 'Espresso', price : 3.50},
   { id: 2, name: 'Cappuccino', price : 6.50},
-  { id: 3, name: 'Latte', , price : 6.00},
+  { id: 3, name: 'Latte', price : 6.00},
   { id: 4, name: 'Cold Brew' , price : 4.50},
   { id: 5, name: 'Matcha Latte' , price : 7.00},
 ]
